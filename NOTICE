@@ -4,7 +4,7 @@ https://yuema137.github.io/ble/
 
 Copyright (c) 2026 Yue Ma
 
-Code (site, scripts, pipeline, tests) is licensed under the MIT License; see
+Code (site, scripts, pipeline, tests) is licensed under the MITNC-1.0 License; see
 LICENSE.
 
 BLE's own data and writing (scores, rankings, frontiers, lifecycle metrics and
@@ -19,7 +19,7 @@ THIRD-PARTY MATERIAL
 Third-party results and materials keep their original terms. This includes the
 source rows in data/raw/, the raw_fields in data/evidence.jsonl, and every
 paper, leaderboard, evaluation log and vendor release that BLE links to. The
-MIT License and CC BY-SA 4.0 do not apply to them. Benchmark questions and
+MITNC-1.0 License and CC BY-SA 4.0 do not apply to them. Benchmark questions and
 answers belong to their respective creators. Each observation cites its source;
 see data/resources.json and docs/DATA_PROVENANCE_POLICY.md.
 

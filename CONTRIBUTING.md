@@ -64,7 +64,7 @@ submitting.
 
 ## Licensing of contributions
 
-By contributing, you agree that code you contribute is licensed under the MIT
+By contributing, you agree that code you contribute is licensed under the MITNC-1.0
 License ([`LICENSE`](LICENSE)), and that data and writing you contribute are
 licensed under CC BY-SA 4.0 ([`LICENSE-DATA`](LICENSE-DATA)). Third-party
 results you add keep their original terms; cite them, and do not bulk-import a

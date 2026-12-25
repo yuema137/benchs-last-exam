@@ -75,7 +75,7 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 
 ## Licensing
 
-- **Code** (site, scripts, pipeline, tests): [MIT](LICENSE).
+- **Code** (site, scripts, pipeline, tests): [MITNC-1.0](LICENSE).
 - **BLE's own data and writing** (the scores, rankings, frontiers, lifecycle
   metrics and classifications BLE computes; benchmark cards; documentation):
   [CC BY-SA 4.0](LICENSE-DATA).
